@@ -1,0 +1,15 @@
+<h2>Git Branches</h2>
+<p>A branch is like a separate workspace where you can make changes and try new ideas without affecting the main project.</p>
+<h3>Common Reasons to Create a Branch</h3>
+<ul>
+    <li>Developing new features</li>
+    <li>Fixing bugs</li>
+    <li>Experimenting with new ideas</li>
+    <li>Collaborating with others without interfering with the main codebase</li>
+</ul>
+
+<p>Creating a New Branch: git branch &lt;branch_name&gt;</p>
+<p>Listing All Branches: git branch</p>
+<p>Switching Between Branches: git checkout &lt;branch_name&gt;</p>
+<p>Creating a New branch and Switching to It: git checkout -b &lt;branch_name&gt;</p>
+<p>Deleting a Branch: git branch -D &lt;branch_name&gt;</p>
